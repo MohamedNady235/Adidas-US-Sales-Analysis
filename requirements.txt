@@ -1,0 +1,8 @@
+# Python 3.10 or newer, plus Java 17 (PySpark needs a JVM on the machine).
+# The notebooks were written in Google Colab: their first cell mounts Google Drive
+# and reads from /content/drive/..., so point those paths at Dataset/ when you
+# run them locally.
+pyspark>=3.5
+pandas>=2.0
+openpyxl>=3.1
+jupyter>=1.0
