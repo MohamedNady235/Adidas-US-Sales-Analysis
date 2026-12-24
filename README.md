@@ -26,7 +26,6 @@ Adidas-US-Sales-Analysis/
 ├── Dataset/
 │   ├── Adidas US Sales Datasets..xlsx
 │   ├── adidas_clean.csv
-│   ├── adidas_clean.xlsx
 │   └── adidas_model_results_updated.xlsx
 │
 ├── Notebooks/
@@ -39,6 +38,8 @@ Adidas-US-Sales-Analysis/
 ├── Reports/
 │   └── Adidas_US_Sales_Project_Report_Updated.docx
 │
+├── requirements.txt
+├── LICENSE
 └── README.md
 ```
 
@@ -104,7 +105,7 @@ All four models are trained in `Notebooks/Adidas_Machine_Learning.ipynb` on the 
 
 - **Dataset:** Original and processed datasets, plus model results.
 - **Notebooks:** Complete project implementation and analysis.
-- **Reports:** Detailed project documentation in PDF and Word formats.
+- **Reports:** Detailed project documentation in Word format.
 
 ## Project Goal
 
