@@ -37,7 +37,6 @@ Adidas-US-Sales-Analysis/
 │   └── Adidas_Machine_Learning.ipynb
 │
 ├── Reports/
-│   ├── Adidas_US_Sales_Project_Report_Updated.pdf
 │   └── Adidas_US_Sales_Project_Report_Updated.docx
 │
 └── README.md
@@ -82,19 +81,21 @@ The target variable is **Operating Profit**.
 
 | Model | RMSE | MAE | R² |
 |---|---:|---:|---:|
-| Random Forest | 9,840.53 | 4,240.89 | 0.9694 |
-| Gradient-Boosted Tree | 9,944.23 | 4,424.35 | 0.9688 |
+| Gradient-Boosted Tree | 8,604.48 | 3,800.19 | 0.9766 |
+| Random Forest | 9,887.99 | 4,260.97 | 0.9691 |
 | Decision Tree | 12,160.54 | 4,994.34 | 0.9533 |
 | Linear Regression | 16,908.51 | 9,597.11 | 0.9098 |
 
-**Best-performing model:** Random Forest Regressor, based on the reported evaluation metrics.
+**Best-performing model:** Gradient-Boosted Tree Regressor, based on the reported evaluation metrics.
+
+All four models are trained in `Notebooks/Adidas_Machine_Learning.ipynb` on the same 80/20 train-test split (seed 42), so the table above is reproduced by running the notebook.
 
 ## Key Findings
 
 - Total sales reached approximately **$899.9 million**.
 - The cleaned dataset contains **9,644 records** and **20 columns**.
 - Online sales represented the largest sales-method category by transaction count.
-- Random Forest achieved the best overall predictive performance among the evaluated models.
+- Gradient-Boosted Trees achieved the best overall predictive performance among the evaluated models.
 - Feature importance analysis highlighted `price_x_units`, `units_sold`, and `sales_x10_flag` as influential features.
 
 **Model interpretation note:** Some sales-related features are strongly associated with operating profit. This relationship should be considered when interpreting model performance and feature importance.
